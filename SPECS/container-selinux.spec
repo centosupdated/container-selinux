@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/projectatomic/%{name}
-%global commit0 ba103acc2c20164e3b566e966c280364bc0d99f5
+%global commit0 85ce14731cafb3cfc25d7f4ce99fd9c7c85ad81c
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,8 +24,8 @@
 
 Name: container-selinux
 Epoch: 2
-Version: 2.21
-Release: 2.git%{shortcommit0}%{?dist}
+Version: 2.28
+Release: 1.git%{shortcommit0}%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -109,6 +109,12 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Mon Oct 9 2017 Dan Walsh <dwalsh@fedoraproject.org> - 2:2.28-.git85ce147
+- bump to v2.28
+
+* Tue Sep 26 2017 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.24-1.gitaeff029
+- bump to v2.24
+
 * Tue Aug 08 2017 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.21-2.gitba103ac
 - Resolves: #1469792
 - built @origin/RHEL-1.12 commit ba103ac
