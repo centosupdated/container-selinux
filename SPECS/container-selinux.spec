@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/projectatomic/%{name}
-%global commit0 86f33cdfe059cdb1361ab8468caa90c9f95c4176
+%global commit0 ff95335b4bc22e780964f5b0dd6dbd9e9300c2ac
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,7 +24,7 @@
 
 Name: container-selinux
 Epoch: 2
-Version: 2.33
+Version: 2.36
 Release: 1.git%{shortcommit0}%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -109,6 +109,10 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Tue Nov 28 2017 Dan Walsh <dwalsh@fedoraproject.org> - 2.36-1
+- Allow containers to relabelto/from all file types to container_file_t
+- Allow container to map chr_files labeled container_file_t
+
 * Wed Nov 8 2017 Dan Walsh <dwalsh@fedoraproject.org> - 2.33-1
 - Allow containers to read /etc/resolv.conf and /etc/hosts if volume
 - mounted into container.
