@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/projectatomic/%{name}
-%global commit0 99e2cfd56536d1c2463ad7a68c29bb478eb67e8a
+%global commit0 1e99f1d53ac4b311c6020971f580fceee0d8cbfa
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,7 +24,7 @@
 
 Name: container-selinux
 Epoch: 2
-Version: 2.75
+Version: 2.94
 Release: 1.git%{shortcommit0}%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -113,6 +113,13 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Thu Mar 28 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.94-1.git1e99f1d
+- Resolves: #1690286 - bump to v2.94
+- Resolves: #1693806, #1689255
+
+* Mon Mar 11 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.89-1.git2521d0d
+- bump to v2.89
+
 * Tue Nov 13 2018 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.75-1.git99e2cfd
 - bump to v2.75
 - built commit 99e2cfd
