@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/projectatomic/%{name}
-%global commit0 aeb7d8f3c171305c539094b90f11333434d8e417
+%global commit0 b13d03b706b691fd9e5a52b014938e19f8213cd4
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,8 +24,8 @@
 
 Name: container-selinux
 Epoch: 2
-Version: 2.95
-Release: 2%{?dist}
+Version: 2.99
+Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -58,6 +58,8 @@ SELinux policy modules for use with container runtimes.
 
 %prep
 %autosetup -Sgit  -n %{name}-%{commit0}
+sed -i '/fs_manage_fusefs_named_pipes(container_domain)/d' container.te
+sed -i '/fs_manage_fusefs_named_sockets(container_domain)/d' container.te
 
 %build
 make
@@ -113,6 +115,9 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Tue Apr 23 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.99-1
+- built commit b13d03b
+
 * Tue Apr 02 2019 Frantisek Kluknavsky <fkluknav@redhat.com> - 2:2.95-2
 - rebase
 
