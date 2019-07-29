@@ -1,8 +1,8 @@
 %global debug_package   %{nil}
 
 # container-selinux
-%global git0 https://github.com/projectatomic/%{name}
-%global commit0 b13d03b706b691fd9e5a52b014938e19f8213cd4
+%global git0 https://github.com/containers/%{name}
+%global commit0 871b7da9f70f1a146f2784419f7c5ecf1296563c
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,7 +24,7 @@
 
 Name: container-selinux
 Epoch: 2
-Version: 2.99
+Version: 2.107
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -115,6 +115,9 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Mon Jun 24 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.107-1
+- bump to v2.107
+
 * Tue Apr 23 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.99-1
 - built commit b13d03b
 
