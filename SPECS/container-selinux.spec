@@ -115,7 +115,7 @@ fi
 %changelog
 * Thu Mar 28 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.94-1.git1e99f1d
 - Resolves: #1690286 - bump to v2.94
-- Resolves: #1693806, #1689255
+- Resolves: #1692513, #1689255
 
 * Mon Mar 11 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.89-1.git2521d0d
 - bump to v2.89
