@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/projectatomic/%{name}
-%global commit0 1e99f1d53ac4b311c6020971f580fceee0d8cbfa
+%global commit0 453b816c74ca17ca891d44a4036a38ea8b3c6593
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -20,12 +20,12 @@
 %global relabel_files() %{_sbindir}/restorecon -R %{_bindir}/*podman* %{_bindir}/*runc* %{_bindir}/*crio %{_bindir}/docker* %{_localstatedir}/run/containerd.sock %{_localstatedir}/run/docker.sock %{_localstatedir}/run/docker.pid %{_sysconfdir}/docker %{_sysconfdir}/crio %{_localstatedir}/log/docker %{_localstatedir}/log/lxc %{_localstatedir}/lock/lxc %{_unitdir}/docker.service %{_unitdir}/docker-containerd.service %{_unitdir}/docker-latest.service %{_unitdir}/docker-latest-containerd.service %{_sysconfdir}/docker %{_libexecdir}/docker* &> /dev/null || :
 
 # Version of SELinux we were using
-%global selinux_policyver 3.13.1-216.el7
+%global selinux_policyver 3.14.3-9.el8
 
 Name: container-selinux
 Epoch: 2
-Version: 2.94
-Release: 1.git%{shortcommit0}%{?dist}
+Version: 2.107
+Release: 2%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -113,9 +113,12 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
-* Thu Mar 28 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.94-1.git1e99f1d
-- Resolves: #1690286 - bump to v2.94
-- Resolves: #1693806, #1689255
+* Tue Aug 13 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.107-2
+- Use at least selinux policy 3.14.3-9.el8,
+  Resolves: #1728700
+
+* Fri Jun 14 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.107-1
+- Resolves: #1720654 - rebase to v2.107
 
 * Mon Mar 11 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.89-1.git2521d0d
 - bump to v2.89
