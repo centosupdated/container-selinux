@@ -25,7 +25,7 @@
 Name: container-selinux
 Epoch: 2
 Version: 2.94
-Release: 1.git%{shortcommit0}%{?dist}
+Release: 2.git%{shortcommit0}%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -113,6 +113,10 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Thu Nov 28 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.94-2.git1e99f1d
+- rebuild because of CVE-2019-9512 and CVE-2019-9514
+- Resolves: #1766316, #1766215
+
 * Thu Mar 28 2019 Lokesh Mandvekar <lsm5@redhat.com> - 2:2.94-1.git1e99f1d
 - Resolves: #1690286 - bump to v2.94
 - Resolves: #1693806, #1689255
