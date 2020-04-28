@@ -106,7 +106,7 @@ fi
 %changelog
 * Wed Dec 11 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.124.0-1
 - update to 2.124.0
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Fri Dec 06 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.123.0-2
 - implement spec file refactoring by Zdenek Pytela, namely:
@@ -119,26 +119,31 @@ fi
   Change formatting so that the lines are vertically aligned
   in the %postun section.
   (https://github.com/containers/container-selinux/pull/85)
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Tue Nov 26 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.123.0-1
 - update to 2.123.0
-- Related: RHELPLAN-25138
+- Related: RHELPLAN-25139
 
 * Mon Nov 25 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.122.0-1
 - update to 2.122.0
+- Related: RHELPLAN-25139
 
 * Thu Nov 21 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.119.0-3.gita233788
 - update to master container-selinux - bug 1769469
+- Related: RHELPLAN-25139
 
 * Tue Nov 19 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.119.0-2
 - fix post scriptlet - fail if semodule fails - bug 1729272
+- Related: RHELPLAN-25139
 
 * Fri Nov 08 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.119.0-1
 - update to 2.119.0
+- Related: RHELPLAN-25139
 
 * Thu Oct 17 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.116-1
-- update to 2.116, bug 1748519
+- update to 2.116
+  Resolves: #1748519
 
 * Tue Aug 13 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.107-2
 - Use at least selinux policy 3.14.3-9.el8,
