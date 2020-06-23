@@ -2,7 +2,7 @@
 
 # container-selinux
 %global git0 https://github.com/containers/container-selinux
-%global commit0 c57a6f9dc5ba77606a7ca541065e3a1e9e00f11e
+%global commit0 911c772740ef94380145b3473b60b9616f57bdc3
 %global shortcommit0 %(c=%{commit0}; echo ${c:0:7})
 
 # container-selinux stuff (prefix with ds_ for version/release etc.)
@@ -24,7 +24,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.119.1
+Version: 2.119.2
 Release: 1.%{shortcommit0}%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -120,6 +120,9 @@ fi
 %{_datadir}/selinux/*
 
 %changelog
+* Tue Jun 02 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.119.2-1.911c772
+- fix #1811759
+
 * Wed Dec 04 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.119.1-2.c57a6f9
 - update to 2.119.1 RHEL7 branch
 - Related: RHELPLAN-26239
