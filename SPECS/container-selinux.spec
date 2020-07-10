@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.132.0
+Version: 2.137.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -106,6 +106,18 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Fri Jun 12 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.137.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.137.0
+- Related: #1821193
+
+* Sun May 31 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.135.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.135.0
+- Related: #1821193
+
+* Fri May 29 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.134.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.134.0
+- Related: #1821193
+
 * Tue May 12 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.132.0-1
 - synchronize containter-tools 8.3.0 with 8.2.1
 - Related: #1821193
