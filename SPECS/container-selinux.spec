@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.135.0
+Version: 2.144.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -106,32 +106,46 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Thu Aug 13 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.144.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.144.0
+- Related: #1821193
+
+* Mon Aug 10 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.143.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.143.0
+- Related: #1821193
+
+* Sun Jul 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.142.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.142.0
+- Related: #1821193
+
+* Sun Jul 19 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.139.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.139.0
+- Related: #1821193
+
+* Fri Jul 10 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.138.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.138.0
+- Related: #1821193
+
+* Fri Jun 12 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.137.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.137.0
+- Related: #1821193
+
 * Sun May 31 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.135.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.135.0
-- Related: RHELPLAN-39206
+- Related: #1821193
 
 * Fri May 29 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.134.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.134.0
-- Related: RHELPLAN-39206
+- Related: #1821193
 
-* Fri May 01 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.132.0-2
-- sync with Fedora and install selinux contexts file into /usr/share/containers/selinux/contexts
-  (thanks to Dan Walsh)
-- do not print error in RPM transaction log when customizable_types file is missing
-- Related: RHELPLAN-39206
-
-* Mon Apr 20 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.132.0-1
-- update to https://github.com/containers/container-selinux/releases/tag/v2.132.0
-- Related: RHELPLAN-39206
-
-* Fri Apr 10 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.131.0-1
-- update to https://github.com/containers/container-selinux/releases/tag/v2.131.0
-- Related: RHELPLAN-39206
+* Tue May 12 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.132.0-1
+- synchronize containter-tools 8.3.0 with 8.2.1
+- Related: #1821193
 
 * Tue Apr 07 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.130.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.130.0
 - don't use macros in changelog
-- Related: #1821204
+- Related: #1821193
 
 * Wed Dec 11 2019 Jindrich Novy <jnovy@redhat.com> - 2:2.124.0-1
 - update to 2.124.0
