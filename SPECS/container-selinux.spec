@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.151.0
+Version: 2.155.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -106,6 +106,25 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Tue Jan 05 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.155.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.155.0
+- Related: #1888571
+
+* Sat Jan 02 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.154.0-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.154.0
+- Related: #1888571
+
+* Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.153.0-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.153.0
+- Related: #1888571
+
+* Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.152.0-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.152.0
+- Related: #1888571
+
 * Tue Nov 03 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.151.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.151.0
 - Related: #1888571
