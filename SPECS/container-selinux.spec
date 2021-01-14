@@ -108,34 +108,34 @@ fi
 %changelog
 * Tue Jan 05 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.155.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.155.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Jan 02 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.154.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.154.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.153.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.153.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.152.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.152.0
-- Related: #1888571
+- Related: #1883490
 
 * Tue Nov 03 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.151.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.151.0
-- Related: #1888571
+- Related: #1883490
 
 * Fri Oct 23 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.150.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.150.0
-- Related: #1888571
+- Related: #1883490
 
-* Thu Oct 22 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.145.0-1
-- synchronize with stream-container-tools-rhel8-rhel-8.4.0
-- Resolves: #1873064
+* Wed Oct 21 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.145.0-1
+- synchronize with stream-container-tools-rhel8
+- Related: #1883490
 
 * Thu Aug 13 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.144.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.144.0
