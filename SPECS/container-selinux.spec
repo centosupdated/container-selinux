@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.155.0
+Version: 2.158.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -106,36 +106,45 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Fri Feb 12 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.158.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.158.0
+- Related: #1883490
+
+* Fri Jan 15 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.156.0-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.156.0
+- Related: #1883490
+
 * Tue Jan 05 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.155.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.155.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Jan 02 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.154.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.154.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.153.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.153.0
-- Related: #1888571
+- Related: #1883490
 
 * Sat Dec 26 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.152.0-1
 - update to
   https://github.com/containers/container-selinux/releases/tag/v2.152.0
-- Related: #1888571
+- Related: #1883490
 
 * Tue Nov 03 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.151.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.151.0
-- Related: #1888571
+- Related: #1883490
 
 * Fri Oct 23 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.150.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.150.0
-- Related: #1888571
+- Related: #1883490
 
-* Thu Oct 22 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.145.0-1
-- synchronize with stream-container-tools-rhel8-rhel-8.4.0
-- Resolves: #1873064
+* Wed Oct 21 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.145.0-1
+- synchronize with stream-container-tools-rhel8
+- Related: #1883490
 
 * Thu Aug 13 2020 Jindrich Novy <jnovy@redhat.com> - 2:2.144.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.144.0
