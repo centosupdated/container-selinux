@@ -19,12 +19,13 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.158.0
+Version: 2.162.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
 Source0: %{git0}/archive/v%{version}.tar.gz
+Patch0: rhel-fix.patch
 BuildArch: noarch
 BuildRequires: git
 BuildRequires: pkgconfig(systemd)
@@ -106,6 +107,23 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Tue May 11 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.162.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.162.0
+- Related: #1954702
+
+* Thu May 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.161.1-2
+- do not use lockdown class yet - it is not available in RHEL
+- Related: #1954702
+
+* Thu May 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.161.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.161.1
+- Related: #1954702
+
+* Thu Apr 29 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.160.2-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.160.2
+- Related: #1954702
+
 * Fri Feb 12 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.158.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.158.0
 - Related: #1883490
