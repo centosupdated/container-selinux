@@ -19,12 +19,14 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.158.0
+Version: 2.164.1
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
 Source0: %{git0}/archive/v%{version}.tar.gz
+Patch0: rhel-fix.patch
+Patch1: container-selinux-1957904.patch
 BuildArch: noarch
 BuildRequires: git
 BuildRequires: pkgconfig(systemd)
@@ -106,6 +108,55 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Wed Jul 21 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.164.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.164.1
+- Related: #1934415
+
+* Thu Jun 17 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.163.0-2
+- fix the build of 2.163.0
+- Resolves: #1957904
+
+* Tue Jun 15 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.163.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.163.0
+- Related: #1934415
+
+* Tue May 25 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.162.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.162.2
+- Related: #1934415
+
+* Wed May 19 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.162.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.162.1
+- Related: #1934415
+
+* Tue May 11 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.162.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.162.0
+- Related: #1934415
+
+* Thu May 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.161.1-2
+- do not use lockdown class yet - it is not available in RHEL
+- Related: #1934415
+
+* Thu May 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.161.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.161.1
+- Related: #1934415
+
+* Wed Apr 28 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.160.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.160.2
+- Related: #1934415
+
+* Mon Apr 26 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.160.1-1
+- update to
+  https://github.com/containers/container-selinux/releases/tag/v2.160.1
+- Related: #1934415
+
+* Wed Mar 31 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.160.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.160.0
+- Related: #1934415
+
+* Tue Mar 23 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.159.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.159.0
+- Related: #1934415
+
 * Fri Feb 12 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.158.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.158.0
 - Related: #1883490
