@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.164.1
+Version: 2.164.2
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -108,6 +108,10 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Tue Aug 03 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.164.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.164.2
+- Related: #1934415
+
 * Wed Jul 21 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.164.1-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.164.1
 - Related: #1934415
