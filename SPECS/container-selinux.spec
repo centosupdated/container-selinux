@@ -19,8 +19,8 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.165.1
-Release: 2%{?dist}
+Version: 2.167.0
+Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -108,6 +108,10 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Thu Aug 26 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.167.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.167.0
+- Related: #1934415
+
 * Wed Aug 25 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.165.1-2
 - update to https://github.com/containers/container-selinux/releases/tag/v2.165.1
 - Related: #1934415
