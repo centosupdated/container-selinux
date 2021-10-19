@@ -19,8 +19,8 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.168.0
-Release: 2%{?dist}
+Version: 2.170.0
+Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -113,6 +113,14 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
+* Wed Oct 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.170.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.170.0
+- Related: #2001445
+
+* Mon Sep 27 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.169.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.169.0
+- Related: #2001445
+
 * Tue Sep 21 2021 Vit Mojzis <vmojzis@redhat.com> - 2:2.168.0-2
 - Start shipping udica templates
 - Related: #2001445
