@@ -108,9 +108,9 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
-* Tue Aug 31 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.167.0-1
+* Mon Aug 30 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.167.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.167.0
-- Related: #1999245
+- Related: #1934415
 
 * Fri Feb 12 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.158.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.158.0
