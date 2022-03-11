@@ -15,17 +15,16 @@
 %global _format() export %1=""; for x in %{modulenames}; do %1+=%2; %1+=" "; done;
 
 # Version of SELinux we were using
-%global selinux_policyver 3.14.3-9.el8
+%global selinux_policyver 3.14.3-80.el8
 
 Epoch: 2
 Name: container-selinux
-Version: 2.170.0
+Version: 2.180.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
 Source0: %{git0}/archive/v%{version}.tar.gz
-Patch0: rhel-fix.patch
 Patch1: container-selinux-1957904.patch
 BuildArch: noarch
 BuildRequires: git
@@ -113,6 +112,62 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
+* Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.180.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.180.0
+- Related: #2061390
+
+* Mon Feb 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.179.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.179.1
+- Related: #2001445
+
+* Fri Feb 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.178.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.178.0
+- Related: #2001445
+
+* Thu Feb 10 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.177.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.177.0
+- Related: #2001445
+
+* Thu Feb 03 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.176.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.176.0
+- Related: #2001445
+
+* Wed Feb 02 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.174.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.174.0
+- Related: #2001445
+
+* Thu Jan 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.2
+- Related: #2001445
+
+* Fri Jan 21 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.1-2
+- update minimal selinux_policy dependency
+- Related: #2001445
+
+* Wed Jan 19 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.1
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-2
+- lockdown allow rule was removed
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.0
+- Related: #2001445
+
+* Fri Jan 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.172.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.172.1
+- Related: #2001445
+
+* Tue Nov 23 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.172.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.172.0
+- Related: #2001445
+
+* Thu Nov 11 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.171.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.171.0
+- Related: #2001445
+
 * Wed Oct 06 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.170.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.170.0
 - Related: #2001445
