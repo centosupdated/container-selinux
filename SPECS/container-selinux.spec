@@ -19,7 +19,7 @@
 
 Epoch: 3
 Name: container-selinux
-Version: 2.178.0
+Version: 2.179.1
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -118,6 +118,10 @@ fi
 
 
 %changelog
+* Mon Feb 28 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.179.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.179.1
+- Related: #2000051
+
 * Fri Feb 11 2022 Jindrich Novy <jnovy@redhat.com> - 3:2.178.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.178.0
 - Related: #2000051
