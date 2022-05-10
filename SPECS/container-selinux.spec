@@ -19,13 +19,12 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.167.0
-Release: 1%{?dist}
+Version: 2.178.0
+Release: 2%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
 Source0: %{git0}/archive/v%{version}.tar.gz
-Patch0: rhel-fix.patch
 Patch1: container-selinux-1957904.patch
 BuildArch: noarch
 BuildRequires: git
@@ -108,6 +107,46 @@ fi
 %{_datadir}/containers/selinux/contexts
 
 %changelog
+* Fri Apr 01 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.178.0-2
+- remove conflict on udica - we still ship udica 2.4 in 3.0-8.6.0
+- Related: #2067540
+
+* Fri Feb 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.178.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.178.0
+- Related: #2001445
+
+* Thu Feb 10 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.177.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.177.0
+- Related: #2001445
+
+* Thu Feb 03 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.176.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.176.0
+- Related: #2001445
+
+* Wed Feb 02 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.174.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.174.0
+- Related: #2001445
+
+* Thu Jan 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.2
+- Related: #2001445
+
+* Wed Jan 19 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.1
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-2
+- lockdown allow rule was removed
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.0
+- Related: #2001445
+
+* Fri Jan 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.172.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.172.1
+- Related: #2001445
+
 * Mon Aug 30 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.167.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.167.0
 - Related: #1934415
