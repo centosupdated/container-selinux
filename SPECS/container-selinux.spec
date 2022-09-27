@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.178.0
+Version: 2.189.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -112,6 +112,34 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
+* Fri Jul 15 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.189.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.189.0
+- Related: #2061390
+
+* Mon Jun 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.188.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.188.0
+- Related: #2061390
+
+* Fri May 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.187.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.187.0
+- Related: #2061390
+
+* Wed Apr 20 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.183.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.183.0
+- Related: #2061390
+
+* Wed Mar 23 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.181.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.181.0
+- Related: #2061390
+
+* Fri Mar 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.180.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.180.0
+- Related: #2061390
+
+* Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.179.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.179.1
+- Related: #2061390
+
 * Fri Feb 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.178.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.178.0
 - Related: #2001445
