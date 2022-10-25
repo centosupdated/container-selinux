@@ -19,7 +19,7 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.188.0
+Version: 2.189.0
 Release: 1%{?dist}
 License: GPLv2
 URL: %{git0}
@@ -112,6 +112,10 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
+* Thu Jul 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.189.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.189.0
+- Related: #2061390
+
 * Tue Jun 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.188.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.188.0
 - Related: #2061390
