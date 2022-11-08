@@ -112,15 +112,15 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
-* Thu Jul 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.189.0-1
+* Fri Jul 15 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.189.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.189.0
 - Related: #2061390
 
-* Tue Jun 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.188.0-1
+* Mon Jun 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.188.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.188.0
 - Related: #2061390
 
-* Tue Jun 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.187.0-1
+* Thu May 26 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.187.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.187.0
 - Related: #2061390
 
@@ -129,15 +129,55 @@ fi
 - Related: #2061390
 
 * Thu Mar 24 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.181.0-1
-- update to
-  https://github.com/containers/container-selinux/releases/tag/v2.181.0
+- update to https://github.com/containers/container-selinux/releases/tag/v2.181.0
+- Related: #2061390
 
 * Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.180.0-1
-- update to
-  https://github.com/containers/container-selinux/releases/tag/v2.180.0
+- update to https://github.com/containers/container-selinux/releases/tag/v2.180.0
+- Related: #2061390
 
-* Mon Mar 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.179.1-1
+* Mon Feb 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.179.1-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.179.1
+- Related: #2001445
+
+* Fri Feb 11 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.178.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.178.0
+- Related: #2001445
+
+* Thu Feb 10 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.177.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.177.0
+- Related: #2001445
+
+* Thu Feb 03 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.176.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.176.0
+- Related: #2001445
+
+* Wed Feb 02 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.174.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.174.0
+- Related: #2001445
+
+* Thu Jan 27 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.2-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.2
+- Related: #2001445
+
+* Fri Jan 21 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.1-2
+- update minimal selinux_policy dependency
+- Related: #2001445
+
+* Wed Jan 19 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.1
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-2
+- lockdown allow rule was removed
+- Related: #2001445
+
+* Wed Jan 12 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.173.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.173.0
+- Related: #2001445
+
+* Fri Jan 07 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.172.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.172.1
 - Related: #2001445
 
 * Tue Nov 23 2021 Jindrich Novy <jnovy@redhat.com> - 2:2.172.0-1
