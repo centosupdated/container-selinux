@@ -19,8 +19,8 @@
 
 Epoch: 2
 Name: container-selinux
-Version: 2.189.0
-Release: 1%{?dist}
+Version: 2.199.0
+Release: 2%{?dist}
 License: GPLv2
 URL: %{git0}
 Summary: SELinux policies for container runtimes
@@ -112,6 +112,43 @@ fi
 %{_datadir}/udica/templates/*
 
 %changelog
+* Tue Feb 07 2023 Jindrich Novy <jnovy@redhat.com> - 2:2.199.0-2
+- revert back to https://github.com/containers/container-selinux/releases/tag/v2.199.0
+  (2.200.0 fails to build as it relies on the new selinux-policy which is not there yet)
+- Related: #2123641
+
+* Tue Feb 07 2023 Jindrich Novy <jnovy@redhat.com> - 2:2.200.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.200.0
+- Related: #2123641
+
+* Mon Jan 30 2023 Jindrich Novy <jnovy@redhat.com> - 2:2.199.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.199.0
+- Related: #2123641
+
+* Fri Jan 06 2023 Jindrich Novy <jnovy@redhat.com> - 2:2.198.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.198.0
+- Related: #2123641
+
+* Thu Jan 05 2023 Jindrich Novy <jnovy@redhat.com> - 2:2.197.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.197.0
+- Related: #2123641
+
+* Thu Dec 15 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.195.1-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.195.1
+- Related: #2123641
+
+* Mon Nov 28 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.193.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.193.0
+- Related: #2123641
+
+* Mon Oct 31 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.191.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.191.0
+- Related: #2123641
+
+* Wed Sep 14 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.190.0-1
+- update to https://github.com/containers/container-selinux/releases/tag/v2.190.0
+- Related: #2123641
+
 * Fri Jul 15 2022 Jindrich Novy <jnovy@redhat.com> - 2:2.189.0-1
 - update to https://github.com/containers/container-selinux/releases/tag/v2.189.0
 - Related: #2061390
